@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill Forge | Premium IT Courses Platform</title>
+    <meta name="description"
+        content="Join 50,000+ students at Skill Forge Academy. Master Web Development, AI, Cybersecurity, Cloud Computing, Data Science, DevOps, and more with expert-led courses.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTopBtn" class="scroll-top-btn" title="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMsg">Success!</span>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <a href="#home" class="logo">
+            <i class="fas fa-code"></i>
+            Skill<span>Forge</span>
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#courses" class="nav-link">Courses</a></li>
+            <li><a href="#features" class="nav-link">Features</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="auth-btns nav-auth">
+            <a href="javascript:void(0)" class="btn btn-outline" id="loginBtn">Login</a>
+            <a href="javascript:void(0)" class="btn btn-primary" id="signupBtn">Sign Up</a>
+        </div>
+        <div class="menu-toggle" id="menuToggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="hero-content">
+            <span class="badge"><i class="fas fa-bolt"></i> Pakistan's #1 IT Academy</span>
+            <h1>Master the Future of <span>IT Skills</span> Today</h1>
+            <p>Join over 50,000 students globally and get certified in Web Development, AI, Cybersecurity, Cloud
+                Computing, Data Science, DevOps, and more — all in one place.</p>
+            <div class="hero-search">
+                <i class="fas fa-search"></i>
+                <input type="text" id="heroSearch" placeholder="Search for a course, e.g. Python, React, AWS...">
+                <button class="btn btn-primary" id="heroSearchBtn">Search</button>
+            </div>
+            <div class="auth-btns" style="margin-top: 30px;">
+                <a href="#courses" class="btn btn-primary"><i class="fas fa-graduation-cap"></i> Browse Courses</a>
+                <a href="#features" class="btn btn-outline"><i class="fas fa-play"></i> Watch Demo</a>
+            </div>
+            <div class="hero-trust">
+                <div class="trust-avatars">
+                    <img src="https://i.pravatar.cc/40?img=1" alt="s1">
+                    <img src="https://i.pravatar.cc/40?img=2" alt="s2">
+                    <img src="https://i.pravatar.cc/40?img=3" alt="s3">
+                    <img src="https://i.pravatar.cc/40?img=4" alt="s4">
+                </div>
+                <p><strong>50,000+</strong> learners already enrolled</p>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&q=80&w=1000"
+                alt="Students learning IT at Skill Forge Academy">
+            <div class="hero-badge-float glass">
+                <i class="fas fa-trophy" style="color: #f59e0b;"></i>
+                <div>
+                    <strong>Top Rated</strong>
+                    <span>4.9 / 5 Stars</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Trusted By Section -->
+    <section class="trusted-section">
+        <p class="trusted-label">Trusted by learners from top organizations</p>
+        <div class="trusted-logos">
+            <span><i class="fab fa-google"></i> Google</span>
+            <span><i class="fab fa-microsoft"></i> Microsoft</span>
+            <span><i class="fab fa-amazon"></i> Amazon</span>
+            <span><i class="fab fa-meta"></i> Meta</span>
+            <span><i class="fab fa-apple"></i> Apple</span>
+            <span><i class="fab fa-ibm"></i> IBM</span>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="stats glass">
+            <div class="stat-item">
+                <i class="fas fa-users stat-icon"></i>
+                <h3 class="counter" data-target="50000">0</h3>
+                <p>Global Students</p>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-chalkboard-teacher stat-icon"></i>
+                <h3 class="counter" data-target="120">0</h3>
+                <p>Expert Instructors</p>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-book-open stat-icon"></i>
+                <h3 class="counter" data-target="300">0</h3>
+                <p>Courses Available</p>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-star stat-icon"></i>
+                <h3 class="counter" data-target="95">0</h3>
+                <p>% Success Rate</p>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-certificate stat-icon"></i>
+                <h3 class="counter" data-target="40000">0</h3>
+                <p>Certificates Issued</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses">
+        <div class="section-title">
+            <span class="section-badge">Our Curriculum</span>
+            <h2>Explore IT Courses</h2>
+            <p>Choose from 300+ expert-led courses across 8 cutting-edge technology domains.</p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="filter-tabs" id="filterTabs">
+            <button class="filter-btn active" data-filter="all"><i class="fas fa-th"></i> All Courses</button>
+            <button class="filter-btn" data-filter="web"><i class="fas fa-code"></i> Web Dev</button>
+            <button class="filter-btn" data-filter="ai"><i class="fas fa-brain"></i> AI & ML</button>
+            <button class="filter-btn" data-filter="cloud"><i class="fas fa-cloud"></i> Cloud</button>
+            <button class="filter-btn" data-filter="security"><i class="fas fa-shield-alt"></i> Security</button>
+            <button class="filter-btn" data-filter="data"><i class="fas fa-database"></i> Data Science</button>
+            <button class="filter-btn" data-filter="devops"><i class="fas fa-cogs"></i> DevOps</button>
+            <button class="filter-btn" data-filter="mobile"><i class="fas fa-mobile-alt"></i> Mobile Dev</button>
+        </div>
+
+        <div class="grid" id="courseGrid">
+
+            <!-- Web Development -->
+            <div class="card glass course-card" data-category="web">
+                <div class="course-badge bestseller">Bestseller</div>
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=600"
+                    alt="Full Stack Development" class="course-img">
+                <div class="card-icon" style="--icon-color: #4f46e5;"><i class="fas fa-code"></i></div>
+                <div class="course-meta">
+                    <span class="course-cat">Web Development</span>
+                    <div class="course-rating"><i class="fas fa-star"></i> 4.9 <small>(2.1k reviews)</small></div>
+                </div>
+                <h3>Full Stack Web Development</h3>
+                <p>Master React, Node.js, MongoDB & Modern Web Architecture from scratch.</p>
+                <div class="course-tags">
+                    <span>React</span><span>Node.js</span><span>MongoDB</span>
+                </div>
+                <div class="course-info">
+                    <span><i class="fas fa-clock"></i> 48 Hours</span>
+                    <span><i class="fas fa-signal"></i> All Levels</span>
+                    <span><i class="fas fa-video"></i> 320 Lessons</span>
+                </div>
+                <div class="card-footer">
+                    <span class="price">$99.00</span>
+                    <a href="javascript:void(0)" class="btn btn-primary btn-sm enroll-btn">Enroll Now <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Cybersecurity -->
+            <div class="card glass course-card" data-category="security">
+                <div class="course-badge hot">Hot</div>
+                <img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&q=80&w=600"
+                    alt="Cyber Security" class="course-img">
+                <div class="card-icon" style="--icon-color: #ef4444;"><i class="fas fa-shield-alt"></i></div>
+                <div class="course-meta">
+                    <span class="course-cat">Cybersecurity</span>
+                    <div class="course-rating"><i class="fas fa-star"></i> 4.8 <small>(1.5k reviews)</small></div>
+                </div>
+                <h3>Cyber Security Pro</h3>
+                <p>Learn ethical hacking, penetration testing, network security & risk defense.</p>
+                <div class="course-tags">
+                    <span>CEH</span><span>Kali Linux</span><span>OSCP</span>
+                </div>
+                <div class="course-info">
+                    <span><i class="fas fa-clock"></i> 55 Hours</span>
+                    <span><i class="fas fa-signal"></i> Intermediate</span>
+                    <span><i class="fas fa-video"></i> 410 Lessons</span>
+                </div>
+                <div class="card-footer">
+                    <span class="price">$129.00</span>
+                    <a href="javascript:void(0)" class="btn btn-primary btn-sm enroll-btn">Enroll Now <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Cloud Computing -->
+            <div class="card glass course-card" data-category="cloud">
+                <div class="course-badge bestseller">Bestseller</div>
+                <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=600"
+                    alt="Cloud Computing" class="course-img">
+                <div class="card-icon" style="--icon-color: #0ea5e9;"><i class="fas fa-cloud"></i></div>
+                <div class="course-meta">
+                    <span class="course-cat">Cloud</span>
+                    <div class="course-rating"><i class="fas fa-star"></i> 4.7 <small>(1.8k reviews)</small></div>
+                </div>
+                <h3>Cloud Architecture (AWS, Azure, GCP)</h3>
+                <p>In-depth training on AWS, Azure, and Google Cloud Platform services & deployments.</p>
+                <div class="course-tags">
+                    <span>AWS</span><span>Azure</span><span>GCP</span>
+                </div>
+                <div class="course-info">
+                    <span><i class="fas fa-clock"></i> 60 Hours</span>
+                    <span><i class="fas fa-signal"></i> All Levels</span>
+                    <span><i class="fas fa-video"></i> 480 Lessons</span>
+                </div>
+                <div class="card-footer">
+                    <span class="price">$149.00</span>
+                    <a href="javascript:void(0)" class="btn btn-primary btn-sm enroll-btn">Enroll Now <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- AI & Machine Learning -->
+            <div class="card glass course-card" data-category="ai">
+                <div class="course-badge new">New</div>
+                <img src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&q=80&w=600"
+                    alt="AI & Machine Learning" class="course-img">
+                <div class="card-icon" style="--icon-color: #a855f7;"><i class="fas fa-brain"></i></div>
+                <div class="course-meta">
+                    <span class="course-cat">AI & ML</span>
+                    <div class="course-rating"><i class="fas fa-star"></i> 4.9 <small>(940 reviews)</small></div>
+                </div>
+                <h3>Artificial Intelligence & Machine Learning</h3>
+                <p>Master deep learning, neural networks, NLP, and computer vision with Python & TensorFlow.</p>
+                <div class="course-tags">
+                    <span>Python</span><span>TensorFlow</span><span>PyTorch</span>
+                </div>
+                <div class="course-info">
+                    <span><i class="fas fa-clock"></i> 70 Hours</span>
+                    <span><i class="fas fa-signal"></i> Advanced</span>
+                    <span><i class="fas fa-video"></i> 520 Lessons</span>
+                </div>
+                <div class="card-footer">
+                    <span class="price">$169.00</span>
+                    <a href="javascript:void(0)" class="btn btn-primary btn-sm enroll-btn">Enroll Now <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Data Science -->
+            <div class="card glass course-card" data-category="data">
+                <div class="course-badge hot">Hot</div>
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=600"
+                    alt="Data Science" class="course-img">
+                <div class="card-icon" style="--icon-color: #10b981;"><i class="fas fa-chart-line"></i></div>
+                <div class="course-meta">
+                    <span class="course-cat">Data Science</span>
+                    <div class="course-rating"><i class="fas fa-star"></i> 4.8 <small>(1.2k reviews)</small></div>
+                </div>
+                <h3>Data Science & Analytics</h3>
+                <p>Master data analysis, visualization, statistical modeling, and business intelligence tools.</p>
+                <div class="course-tags">
+                    <span>Python</span><span>Pandas</span><span>Power BI</span>
+                </div>
+                <div class="course-info">
+                    <span><i class="fas fa-clock"></i> 52 Hours</span>
+                    <span><i class="fas fa-signal"></i> Intermediate</span>
+                    <span><i class="fas fa-video"></i> 380 Lessons</span>
+                </div>
+                <div class="card-footer">
+                    <span class="price">$139.00</span>
+                    <a href="javascript:void(0)" class="btn btn-primary btn-sm enroll-btn">Enroll Now <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- DevOps -->
+            <div class="card glass course-card" data-category="devops">
+                <div class="course-badge new">New</div>
+                <img src="https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?auto=format&fit=crop&q=80&w=600"
+                    alt="DevOps Engineering" class="course-img">
+                <div class="card-icon" style="--icon-color: #f59e0b;"><i class="fas fa-cogs"></i></div>
+                <div class="course-meta">
+                    <span class="course-cat">DevOps</span>
+                    <div class="course-rating"><i class="fas fa-star"></i> 4.7 <small>(870 reviews)</small></div>
+                </div>
+                <h3>DevOps Engineering & CI/CD</h3>
+                <p>Master Docker, Kubernetes, Jenkins, Terraform & GitOps workflows for modern deployments.</p>
+                <div class="course-tags">
+                    <span>Docker</span><span>Kubernetes</span><span>Jenkins</span>
+                </div>
+                <div class="course-info">
+                    <span><i class="fas fa-clock"></i> 58 Hours</span>
+                    <span><i class="fas fa-signal"></i> Intermediate</span>
+                    <span><i class="fas fa-video"></i> 420 Lessons</span>
+                </div>
+                <div class="card-footer">
+                    <span class="price">$159.00</span>
+                    <a href="javascript:void(0)" class="btn btn-primary btn-sm enroll-btn">Enroll Now <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Mobile Development -->
+            <div class="card glass course-card" data-category="mobile">
+                <div class="course-badge bestseller">Bestseller</div>
+                <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&q=80&w=600"
+                    alt="Mobile App Development" class="course-img">
+                <div class="card-icon" style="--icon-color: #06b6d4;"><i class="fas fa-mobile-alt"></i></div>
+                <div class="course-meta">
+                    <span class="course-cat">Mobile Dev</span>
+                    <div class="course-rating"><i class="fas fa-star"></i> 4.8 <small>(1.4k reviews)</small></div>
+                </div>
+                <h3>Mobile App Development (Flutter & React Native)</h3>
+                <p>Build cross-platform iOS & Android apps with Flutter, React Native & Firebase.</p>
+                <div class="course-tags">
+                    <span>Flutter</span><span>React Native</span><span>Firebase</span>
+                </div>
+                <div class="course-info">
+                    <span><i class="fas fa-clock"></i> 46 Hours</span>
+                    <span><i class="fas fa-signal"></i> All Levels</span>
+                    <span><i class="fas fa-video"></i> 340 Lessons</span>
+                </div>
+                <div class="card-footer">
+                    <span class="price">$119.00</span>
+                    <a href="javascript:void(0)" class="btn btn-primary btn-sm enroll-btn">Enroll Now <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Database Management -->
+            <div class="card glass course-card" data-category="data">
+                <div class="course-badge hot">Hot</div>
+                <img src="https://images.unsplash.com/photo-1544383835-bda2bc66a55d?auto=format&fit=crop&q=80&w=600"
+                    alt="Database Management" class="course-img">
+                <div class="card-icon" style="--icon-color: #f97316;"><i class="fas fa-database"></i></div>
+                <div class="course-meta">
+                    <span class="course-cat">Data Science</span>
+                    <div class="course-rating"><i class="fas fa-star"></i> 4.6 <small>(760 reviews)</small></div>
+                </div>
+                <h3>Database Management (SQL & NoSQL)</h3>
+                <p>Master MySQL, PostgreSQL, MongoDB, Redis & database design principles for production apps.</p>
+                <div class="course-tags">
+                    <span>MySQL</span><span>PostgreSQL</span><span>MongoDB</span>
+                </div>
+                <div class="course-info">
+                    <span><i class="fas fa-clock"></i> 38 Hours</span>
+                    <span><i class="fas fa-signal"></i> Beginner</span>
+                    <span><i class="fas fa-video"></i> 280 Lessons</span>
+                </div>
+                <div class="card-footer">
+                    <span class="price">$89.00</span>
+                    <a href="javascript:void(0)" class="btn btn-primary btn-sm enroll-btn">Enroll Now <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- UI/UX Design -->
+            <div class="card glass course-card" data-category="web">
+                <div class="course-badge new">New</div>
+                <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&q=80&w=600"
+                    alt="UI/UX Design" class="course-img">
+                <div class="card-icon" style="--icon-color: #ec4899;"><i class="fas fa-palette"></i></div>
+                <div class="course-meta">
+                    <span class="course-cat">Web Development</span>
+                    <div class="course-rating"><i class="fas fa-star"></i> 4.9 <small>(1.1k reviews)</small></div>
+                </div>
+                <h3>UI/UX Design & Figma Mastery</h3>
+                <p>Design stunning user interfaces and seamless user experiences using Figma, Adobe XD & design systems.
+                </p>
+                <div class="course-tags">
+                    <span>Figma</span><span>Adobe XD</span><span>Prototyping</span>
+                </div>
+                <div class="course-info">
+                    <span><i class="fas fa-clock"></i> 40 Hours</span>
+                    <span><i class="fas fa-signal"></i> Beginner</span>
+                    <span><i class="fas fa-video"></i> 300 Lessons</span>
+                </div>
+                <div class="card-footer">
+                    <span class="price">$109.00</span>
+                    <a href="javascript:void(0)" class="btn btn-primary btn-sm enroll-btn">Enroll Now <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Blockchain -->
+            <div class="card glass course-card" data-category="ai">
+                <div class="course-badge new">New</div>
+                <img src="https://images.unsplash.com/photo-1639762681057-408e52192e55?auto=format&fit=crop&q=80&w=600"
+                    alt="Blockchain Development" class="course-img">
+                <div class="card-icon" style="--icon-color: #8b5cf6;"><i class="fas fa-link"></i></div>
+                <div class="course-meta">
+                    <span class="course-cat">AI & ML</span>
+                    <div class="course-rating"><i class="fas fa-star"></i> 4.7 <small>(590 reviews)</small></div>
+                </div>
+                <h3>Blockchain & Web3 Development</h3>
+                <p>Build decentralized applications with Solidity, Ethereum, Smart Contracts & NFT platforms.</p>
+                <div class="course-tags">
+                    <span>Solidity</span><span>Ethereum</span><span>Web3.js</span>
+                </div>
+                <div class="course-info">
+                    <span><i class="fas fa-clock"></i> 45 Hours</span>
+                    <span><i class="fas fa-signal"></i> Advanced</span>
+                    <span><i class="fas fa-video"></i> 360 Lessons</span>
+                </div>
+                <div class="card-footer">
+                    <span class="price">$179.00</span>
+                    <a href="javascript:void(0)" class="btn btn-primary btn-sm enroll-btn">Enroll Now <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Network Engineering -->
+            <div class="card glass course-card" data-category="security">
+                <div class="course-badge bestseller">Bestseller</div>
+                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&q=80&w=600"
+                    alt="Network Engineering" class="course-img">
+                <div class="card-icon" style="--icon-color: #14b8a6;"><i class="fas fa-network-wired"></i></div>
+                <div class="course-meta">
+                    <span class="course-cat">Cybersecurity</span>
+                    <div class="course-rating"><i class="fas fa-star"></i> 4.8 <small>(1.3k reviews)</small></div>
+                </div>
+                <h3>Network Engineering & CCNA</h3>
+                <p>Master Cisco networking, routing, switching, VPNs & prepare for CCNA / CompTIA Network+
+                    certification.</p>
+                <div class="course-tags">
+                    <span>CCNA</span><span>Cisco</span><span>CompTIA</span>
+                </div>
+                <div class="course-info">
+                    <span><i class="fas fa-clock"></i> 65 Hours</span>
+                    <span><i class="fas fa-signal"></i> Intermediate</span>
+                    <span><i class="fas fa-video"></i> 500 Lessons</span>
+                </div>
+                <div class="card-footer">
+                    <span class="price">$139.00</span>
+                    <a href="javascript:void(0)" class="btn btn-primary btn-sm enroll-btn">Enroll Now <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Python Programming -->
+            <div class="card glass course-card" data-category="ai">
+                <div class="course-badge hot">Hot</div>
+                <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&q=80&w=600"
+                    alt="Python Programming" class="course-img">
+                <div class="card-icon" style="--icon-color: #eab308;"><i class="fab fa-python"></i></div>
+                <div class="course-meta">
+                    <span class="course-cat">AI & ML</span>
+                    <div class="course-rating"><i class="fas fa-star"></i> 4.9 <small>(3.2k reviews)</small></div>
+                </div>
+                <h3>Python Programming Masterclass</h3>
+                <p>From beginner to expert Python — automation, web scraping, APIs, Django & Flask full stack
+                    development.</p>
+                <div class="course-tags">
+                    <span>Python</span><span>Django</span><span>Flask</span>
+                </div>
+                <div class="course-info">
+                    <span><i class="fas fa-clock"></i> 50 Hours</span>
+                    <span><i class="fas fa-signal"></i> Beginner</span>
+                    <span><i class="fas fa-video"></i> 400 Lessons</span>
+                </div>
+                <div class="card-footer">
+                    <span class="price">$79.00</span>
+                    <a href="javascript:void(0)" class="btn btn-primary btn-sm enroll-btn">Enroll Now <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+        </div>
+        <div class="courses-cta">
+            <a href="javascript:void(0)" class="btn btn-outline" id="viewAllBtn"><i class="fas fa-th-large"></i> View
+                All 300+ Courses</a>
+        </div>
+    </section>
+
+    <!-- Features / Why Choose Us -->
+    <section id="features" class="features-section">
+        <div class="section-title">
+            <span class="section-badge">Why Us</span>
+            <h2>Why Learn With <span class="gradient-text">Skill Forge?</span></h2>
+            <p>We provide world-class tools, mentorship, and career support for your growth.</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-item glass">
+                <div class="feature-icon" style="--fg: #4f46e5;"><i class="fas fa-certificate"></i></div>
+                <h3>Global Certifications</h3>
+                <p>Earn industry-recognized certificates accepted by top tech companies like Google, Amazon & Microsoft.
+                </p>
+            </div>
+            <div class="feature-item glass">
+                <div class="feature-icon" style="--fg: #0ea5e9;"><i class="fas fa-users"></i></div>
+                <h3>Expert Mentors</h3>
+                <p>Learn from senior engineers & professionals currently working at FAANG and top startups worldwide.
+                </p>
+            </div>
+            <div class="feature-item glass">
+                <div class="feature-icon" style="--fg: #10b981;"><i class="fas fa-laptop-code"></i></div>
+                <h3>Hands-on Projects</h3>
+                <p>Build 50+ real-world projects to showcase in your portfolio and impress recruiters.</p>
+            </div>
+            <div class="feature-item glass">
+                <div class="feature-icon" style="--fg: #f59e0b;"><i class="fas fa-infinity"></i></div>
+                <h3>Lifetime Access</h3>
+                <p>Pay once and access your courses forever — including all future updates and new content.</p>
+            </div>
+            <div class="feature-item glass">
+                <div class="feature-icon" style="--fg: #ef4444;"><i class="fas fa-headset"></i></div>
+                <h3>24/7 Support</h3>
+                <p>Get help anytime from our AI-powered support system and dedicated community mentors.</p>
+            </div>
+            <div class="feature-item glass">
+                <div class="feature-icon" style="--fg: #a855f7;"><i class="fas fa-briefcase"></i></div>
+                <h3>Career Placement</h3>
+                <p>Get matched with 500+ hiring partners. Our placement cell helps you land your dream IT job.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Path Section -->
+    <section class="path-section">
+        <div class="section-title">
+            <span class="section-badge">For Everyone</span>
+            <h2>Your Learning <span class="gradient-text">Journey</span></h2>
+            <p>Whether you're a complete beginner or a seasoned developer, we have the right path for you.</p>
+        </div>
+        <div class="path-grid">
+            <div class="path-card glass">
+                <div class="path-step">01</div>
+                <i class="fas fa-seedling path-icon"></i>
+                <h3>Beginner</h3>
+                <p>Start with fundamentals — HTML, CSS, Python, or Networking basics. Zero experience needed.</p>
+                <ul>
+                    <li><i class="fas fa-check"></i> Web Design Basics</li>
+                    <li><i class="fas fa-check"></i> Python for Beginners</li>
+                    <li><i class="fas fa-check"></i> IT Fundamentals</li>
+                </ul>
+            </div>
+            <div class="path-card glass">
+                <div class="path-step">02</div>
+                <i class="fas fa-rocket path-icon"></i>
+                <h3>Intermediate</h3>
+                <p>Level up with frameworks, databases, and real project building experience.</p>
+                <ul>
+                    <li><i class="fas fa-check"></i> Full Stack Development</li>
+                    <li><i class="fas fa-check"></i> Database Design</li>
+                    <li><i class="fas fa-check"></i> Cloud Fundamentals</li>
+                </ul>
+            </div>
+            <div class="path-card glass">
+                <div class="path-step">03</div>
+                <i class="fas fa-crown path-icon"></i>
+                <h3>Advanced</h3>
+                <p>Master cutting-edge skills — AI, blockchain, cybersecurity, and system architecture.</p>
+                <ul>
+                    <li><i class="fas fa-check"></i> AI & Deep Learning</li>
+                    <li><i class="fas fa-check"></i> Cybersecurity Pro</li>
+                    <li><i class="fas fa-check"></i> Blockchain & Web3</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="about-grid">
+            <div class="about-visual">
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=800"
+                    alt="Skill Forge team and students">
+                <div class="about-stat-card glass">
+                    <i class="fas fa-award" style="color: #f59e0b; font-size: 2rem;"></i>
+                    <h4>Award-Winning</h4>
+                    <p>Best Online IT Academy 2025</p>
+                </div>
+            </div>
+            <div class="about-content">
+                <span class="section-badge">About Us</span>
+                <h2>Forging the Next Generation of <span class="gradient-text">IT Professionals</span></h2>
+                <p>Skill Forge Academy was founded with a single mission: to make world-class IT education accessible to
+                    everyone, everywhere. From Karachi to California, our students are building the future.</p>
+                <p style="margin-top: 15px;">We partner with industry leaders and maintain a curriculum that's always
+                    up-to-date with the latest technologies and market demands — so you're always learning what
+                    employers want.</p>
+                <div class="about-features">
+                    <div class="about-feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Industry-aligned curriculum updated quarterly</span>
+                    </div>
+                    <div class="about-feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Real projects with actual company briefs</span>
+                    </div>
+                    <div class="about-feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Career counseling & job placement support</span>
+                    </div>
+                    <div class="about-feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Learn at your own pace, anytime, anywhere</span>
+                    </div>
+                </div>
+                <a href="#courses" class="btn btn-primary" style="margin-top: 30px;"><i
+                        class="fas fa-graduation-cap"></i> Start Learning Today</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials">
+        <div class="section-title">
+            <span class="section-badge">Student Reviews</span>
+            <h2>What Our Students <span class="gradient-text">Say</span></h2>
+            <p>Don't just take our word for it — hear from 50,000+ learners who transformed their careers.</p>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card glass">
+                <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                        class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                <p>"Skill Forge completely changed my career. I went from zero coding knowledge to landing a React
+                    developer job at a startup in just 8 months!"</p>
+                <div class="testimonial-author">
+                    <img src="https://i.pravatar.cc/50?img=11" alt="Ahmed K.">
+                    <div>
+                        <strong>Ahmed Khan</strong>
+                        <span>Frontend Developer, Karachi</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card glass">
+                <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                        class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                <p>"The Cyber Security Pro course is absolutely world-class. The practical labs and real-world scenarios
+                    make it the best preparation for CEH certification."</p>
+                <div class="testimonial-author">
+                    <img src="https://i.pravatar.cc/50?img=45" alt="Sarah M.">
+                    <div>
+                        <strong>Sarah Mirza</strong>
+                        <span>Security Analyst, Dubai</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card glass">
+                <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                        class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                <p>"The AI & ML course gave me the tools to build my own startup. The mentors are genuinely brilliant
+                    engineers with amazing teaching skills."</p>
+                <div class="testimonial-author">
+                    <img src="https://i.pravatar.cc/50?img=33" alt="Usman R.">
+                    <div>
+                        <strong>Usman Raza</strong>
+                        <span>AI Engineer, Islamabad</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter / CTA Section -->
+    <section id="contact" class="newsletter-section">
+        <div class="newsletter-content glass">
+            <div class="blob blob-3"></div>
+            <span class="section-badge">Get Started</span>
+            <h2>Ready to <span class="gradient-text">Launch Your IT Career?</span></h2>
+            <p>Subscribe for free course previews, industry insights, and exclusive student offers.</p>
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" placeholder="Enter your email address..." required>
+                <button type="submit" class="btn btn-primary">Get Free Access <i
+                        class="fas fa-arrow-right"></i></button>
+            </form>
+            <p class="newsletter-note"><i class="fas fa-lock"></i> No spam. Unsubscribe at any time.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <a href="#home" class="logo" style="margin-bottom: 20px;">
+                    <i class="fas fa-code"></i>
+                    Skill<span>Forge</span>
+                </a>
+                <p style="color: var(--text-muted); line-height: 1.8;">Empowering the next generation of tech leaders
+                    through world-class IT education and expert mentorship.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <!-- <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a> -->
+                    <!-- <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a> -->
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#testimonials">Reviews</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>IT Categories</h4>
+                <ul>
+                    <li><a href="#">Web Development</a></li>
+                    <li><a href="#">Cyber Security</a></li>
+                    <li><a href="#">Cloud Computing</a></li>
+                    <li><a href="#">Data Science & AI</a></li>
+                    <li><a href="#">DevOps & CI/CD</a></li>
+                    <li><a href="#">Mobile Development</a></li>
+                    <li><a href="#">Blockchain & Web3</a></li>
+                    <li><a href="#">Network Engineering</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <ul class="contact-list">
+                    <li><i class="fas fa-map-marker-alt"></i> Karachi, Pakistan</li>
+                    <li><i class="fas fa-envelope"></i> hello@skillforge.pk</li>
+                    <li><i class="fas fa-phone"></i> +92 300 1234567</li>
+                    <li><i class="fas fa-clock"></i> Mon – Sat: 9 AM – 9 PM</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Skill Forge Academy. All rights reserved.</p>
+            <!-- <p>&copy; 2026 Skill Forge Academy. All rights reserved. | Built with <i class="fas fa-heart"
+                    style="color: #ef4444;"></i> in Karachi, Pakistan</p> -->
+        </div>
+    </footer>
+
+    <!-- Authentication Modals -->
+    <div class="modal-overlay" id="modalOverlay">
+        <!-- Login Modal Content -->
+        <div class="modal-content glass" id="loginContent">
+            <span class="modal-close" id="closeModal">&times;</span>
+            <div class="auth-form">
+                <div class="modal-logo"><i class="fas fa-code"></i> Skill<span>Forge</span></div>
+                <h2>Welcome Back</h2>
+                <p>Login to your Skill Forge account</p>
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label><i class="fas fa-envelope"></i> Email Address</label>
+                        <input type="email" placeholder="name@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-lock"></i> Password</label>
+                        <input type="password" placeholder="••••••••" required>
+                    </div>
+                    <div class="form-options">
+                        <label class="checkbox-label"><input type="checkbox"> Remember me</label>
+                        <a href="javascript:void(0)" class="forgot-link">Forgot password?</a>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Login to Account</button>
+                    <div class="toggle-auth">
+                        Don't have an account? <a href="javascript:void(0)" id="toSignup">Sign Up Free</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Signup Modal Content -->
+        <div class="modal-content glass" id="signupContent" style="display: none;">
+            <span class="modal-close" id="closeSignup">&times;</span>
+            <div class="auth-form">
+                <div class="modal-logo"><i class="fas fa-code"></i> Skill<span>Forge</span></div>
+                <h2>Join Us Today</h2>
+                <p>Start your IT learning journey with us</p>
+                <form id="signupForm">
+                    <div class="form-group">
+                        <label><i class="fas fa-user"></i> Full Name</label>
+                        <input type="text" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-envelope"></i> Email Address</label>
+                        <input type="email" placeholder="name@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-lock"></i> Password</label>
+                        <input type="password" placeholder="Create a strong password" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Create Free Account</button>
+                    <div class="toggle-auth">
+                        Already have an account? <a href="javascript:void(0)" id="toLogin">Login Here</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
